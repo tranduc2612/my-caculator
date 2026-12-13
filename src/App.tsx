@@ -62,6 +62,8 @@ function App() {
 
   return (
     <>
+      <title>Máy tính của tôi 🧮</title>
+
       <div className="container">
         <div className="calc-body">
           <div className="calc-screen">
