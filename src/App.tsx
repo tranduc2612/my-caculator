@@ -6,7 +6,7 @@ import { calculate } from './common/ultis';
 function App() {
   const [input, setInput] = useState<string>('0');
   const [result, setResult] = useState<string>('0');
-  const intervalRef = useRef<any>(null);
+  const intervalRef = useRef<ReturnType<typeof setInterval>>(undefined);
 
   const renderClassBtn = (keyType: string) => {
     switch (keyType) {
@@ -23,7 +23,7 @@ function App() {
     let resultInput = input;
     if (key === 'C') {
       clearInterval(intervalRef.current);
-      intervalRef.current = null;
+      intervalRef.current = undefined;
       return;
     }
     if (key === '=') {
